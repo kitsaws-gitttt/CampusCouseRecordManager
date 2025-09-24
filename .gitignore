@@ -1,0 +1,28 @@
+# Ignore compiled class files
+*.class
+
+# Ignore build output folders
+bin/
+out/
+
+# Ignore VS Code workspace settings
+.vscode/
+
+# Ignore Mac OS system files
+.DS_Store
+
+# Ignore Windows system files
+Thumbs.db
+
+# Ignore log files
+*.log
+
+# Ignore temporary files
+*.tmp
+*.temp
+
+# Ignore backup folders (timestamped backup folders)
+backup*/
+
+# Ignore exported data files
+exports/
